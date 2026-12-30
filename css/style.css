@@ -1,0 +1,28 @@
+/* Fonts */
+
+/* Resets */
+
+*{
+  padding: 0;
+  margin: 0;
+  box-sizing: border-box;
+}
+html{
+  scroll-behavior: smooth;
+}
+body{
+  font-family: Vazir;
+}
+body::-webkit-scrollbar {
+  display: none;
+}
+main {
+  flex: 1;
+}
+a {
+  text-decoration: none;
+  color: inherit;
+}
+ul {
+  list-style: none;
+}
